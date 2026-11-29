@@ -43,7 +43,7 @@ jobs:
         make -C gui Makefile.qmake
 
     - name: Initialize CodeQL
-      uses: github/codeql-action/init@v4.39.3
+      uses: github/codeql-action/init@v4.39.5
       with:
         languages: ${{ matrix.language }}
         build-mode: ${{ matrix.build-mode }}
@@ -58,7 +58,7 @@ jobs:
 
     - name: Perform CodeQL Analysis
       id: analyze
-      uses: github/codeql-action/analyze@v4.39.3
+      uses: github/codeql-action/analyze@v4.39.5
       with:
         category: "/language:${{matrix.language}}"
         output: sarif-results
